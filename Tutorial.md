@@ -26,3 +26,5 @@ Also, this is what you will need to follow the tutorial hands-on:
 
 ## Resources
 1. [Planning.Domains online editor demo](http://editor.planning.domains/#read_session=zs0KNVYtQr)
+1. [Handls-on PDDL](https://youtu.be/XW0z8Oik6G8) YouTube channel
+1. [Planning.wiki](https://planning.wiki/) PDDL Reference
