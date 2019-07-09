@@ -33,8 +33,9 @@ To follow along, this is what you need:
 1. [Education.Planning.Domains](http://education.planning.domains)
 1. [Handls-on PDDL](https://youtu.be/XW0z8Oik6G8) YouTube channel
 1. [Planning.wiki](https://planning.wiki/) PDDL Reference + link to join the Slack community
+1. [Template-based PDDL Problem file generation samples](https://github.com/jan-dolejsi/vscode-pddl-samples) 
 
 ## Your Feedback
 
 Your feedback is important to us. Please submit fill in this short [Feedback form](https://forms.microsoft.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAIRfPbdURElVUFhQOTE3MEdPRUNFUjRZUFVWN09SUy4u)\
-![Tutorial sign-up form](https://github.com/jan-dolejsi/icaps19/blob/master/ICAPS19_PDDL_Tooling_Tutorial_sign-up.png?raw=true)
+![Tutorial sign-up form](https://github.com/jan-dolejsi/icaps19/blob/master/ICAPS19_PDDL_Tooling_Tutorial_sign-up.png?raw=true) see [ScriptedTemplating](https://github.com/jan-dolejsi/vscode-pddl-samples/tree/master/ScriptedTemplating), [DriverLog](https://github.com/jan-dolejsi/vscode-pddl-samples/tree/master/DriverLog) or [Blocksworld](https://github.com/jan-dolejsi/vscode-pddl-samples/tree/master/Blocksworld)
