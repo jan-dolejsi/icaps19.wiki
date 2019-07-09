@@ -22,11 +22,15 @@ To follow along, this is what you need:
 
 1. [editor.planning.domains](http://editor.planning.domains)
 1. Online tutorial [demo session](http://editor.planning.domains/#read_session=zs0KNVYtQr) ID: zs0KNVYtQr
-1. Demo [classroom assignment session](http://editor.planning.domains/#read_session=0Nu5SWrTDe) ID: 0Nu5SWrTDe
+1. Demo [course assignment session](http://editor.planning.domains/#read_session=0Nu5SWrTDe) ID: 0Nu5SWrTDe
+    - Be one of our 10 volunteers and play the role of a demo student, or
+    - Clone this session and create your own by either:
+        - Online: click Session > Save
+        - In VS Code: by F1 > _PDDL: Duplicate a Planning.Domains session as writable_, or via the same command in the Source Control panel.
 
 ## Resources
 
-1. [Planning.Domains online editor demo](http://editor.planning.domains/#read_session=zs0KNVYtQr)
+1. [Education.Planning.Domains](http://education.planning.domains)
 1. [Handls-on PDDL](https://youtu.be/XW0z8Oik6G8) YouTube channel
 1. [Planning.wiki](https://planning.wiki/) PDDL Reference + link to join the Slack community
 
