@@ -35,6 +35,9 @@ To follow along, this is what you need:
 1. [Planning.wiki](https://planning.wiki/) PDDL Reference + link to join the Slack community
 1. [Template-based PDDL Problem file generation samples](https://github.com/jan-dolejsi/vscode-pddl-samples)  see [ScriptedTemplating](https://github.com/jan-dolejsi/vscode-pddl-samples/tree/master/ScriptedTemplating), [DriverLog](https://github.com/jan-dolejsi/vscode-pddl-samples/tree/master/DriverLog) or [Blocksworld](https://github.com/jan-dolejsi/vscode-pddl-samples/tree/master/Blocksworld)
 1. Become a _pro_ with [VS Code keyboard shortcuts](https://github.com/jan-dolejsi/vscode-pddl/wiki/Keyboard-shortcuts)
+1. Adapting your planner to the VS Code PDDL extension:
+    * [How to configure the extension to use your planner](https://github.com/jan-dolejsi/vscode-pddl/wiki/Configuring-the-PDDL-planner)
+    * [How to populate the search tree debugger](https://github.com/jan-dolejsi/vscode-pddl/wiki/Search-tree-debugger-API)
 
 ## Your Feedback
 
